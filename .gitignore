@@ -1,0 +1,15 @@
+# 常见忽略文件
+*.log
+*.tmp
+*.swp
+*~
+.DS_Store
+node_modules/
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
+.augment/
+# 忽略包含敏感信息的配置文件
+trunk/conf/full.conf
